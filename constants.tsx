@@ -16,7 +16,7 @@ export const REVIEWS: Review[] = [
   },
   {
     id: 3,
-    author: "David K.",
+    author: "Daniel K.",
     rating: 5,
     text: "Best neighborhood spot. No posturing, just good burgers and cold beer. The parking lot is a huge plus."
   }
@@ -57,7 +57,7 @@ export const FEATURED_FOOD: FoodCard[] = [
     title: "Burgers",
     image: "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&q=80&w=800",
     items: [
-      { name: "David's Smash Burger", price: "$14" },
+      { name: "House Smash Burger", price: "$14" },
       { name: "Double Cheeseburger", price: "$16" }
     ],
     link: "menu#burgers"
@@ -87,7 +87,7 @@ export const FULL_MENU = {
     { name: "Fried Pickles", price: "$9", description: "Hand-breaded spears with spicy dipping sauce.", allergens: ["V"] }
   ],
   burgers: [
-    { name: "David's Smash Burger", price: "$14", description: "Two thin patties, American cheese, pickles, onion, and secret sauce.", allergens: [] },
+    { name: "House Smash Burger", price: "$14", description: "Two thin patties, American cheese, pickles, onion, and secret sauce.", allergens: [] },
     { name: "Double Cheeseburger", price: "$16", description: "Our classic smash burger with double the meat and cheese.", allergens: [] },
     { name: "Bacon Blue Burger", price: "$16", description: "Bacon, blue cheese crumbles, and caramelized onions.", allergens: [] },
     { name: "Garden Burger", price: "$14", description: "House-made black bean patty with all the fixings.", allergens: ["V"] }

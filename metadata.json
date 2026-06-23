@@ -1,7 +1,7 @@
 
 {
-  "name": "David's Kitchen - Cincinnati",
-  "description": "Cincinnati’s neighborhood spot for comfort food and cocktails. Straightforward American comfort food without pretense.",
+  "name": "The Red Booth Tavern",
+  "description": "Demo restaurant website — not a real business. Built by Grey Chair Digital.",
   "requestFramePermissions": [
     "geolocation"
   ]

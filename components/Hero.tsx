@@ -1,6 +1,7 @@
 
 import React, { useEffect, useState } from 'react';
 import { Page } from '../App';
+import { SITE } from '../site';
 
 interface HeroProps {
   onNavigate: (page: Page) => void;
@@ -29,7 +30,7 @@ const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
       <div className="absolute inset-0">
         <img
           src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&q=80&w=1600"
-          alt="David's Kitchen Burger"
+          alt={`${SITE.name} burger`}
           className="w-full h-full object-cover"
           loading="eager"
         />
@@ -41,7 +42,7 @@ const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
           Brunch. Burgers. Dinner.
         </h1>
         <p className="text-white text-lg md:text-xl max-w-lg mb-8 font-bold">
-          Cincinnati’s neighborhood spot for comfort food and cocktails.
+          {SITE.tagline}
         </p>
         
         <div className="flex flex-col sm:row gap-4 mb-8 w-full sm:w-auto">

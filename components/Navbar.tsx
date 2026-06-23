@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import { Menu as MenuIcon, X } from 'lucide-react';
 import { Page } from '../App';
+import Logo from './Logo';
 
 interface NavbarProps {
   onNavigate: (page: Page) => void;
@@ -28,26 +29,7 @@ const Navbar: React.FC<NavbarProps> = ({ onNavigate, currentPage }) => {
               className="flex items-center group py-2"
               aria-label="Go to Home"
             >
-              <div className="p-1 rounded-sm">
-                <img 
-                  src="/logo.png" 
-                  alt="David's Kitchen + Bar" 
-                  className="h-12 w-auto"
-                  onError={(e) => {
-                    // Fallback to text if image fails
-                    e.currentTarget.style.display = 'none';
-                    const parent = e.currentTarget.parentElement;
-                    if (parent) {
-                      parent.innerHTML = `
-                        <div class="flex flex-col leading-none text-left">
-                          <span class="font-black text-2xl tracking-tighter text-navy">DAVID'S</span>
-                          <span class="font-bold text-[10px] tracking-[0.3em] text-sand">KITCHEN + BAR</span>
-                        </div>
-                      `;
-                    }
-                  }}
-                />
-              </div>
+              <Logo size="sm" />
             </button>
           </div>
           

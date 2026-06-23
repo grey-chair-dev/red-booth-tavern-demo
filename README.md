@@ -1,6 +1,9 @@
-# David's Kitchen + Bar - Cincinnati
+# The Red Booth Tavern (Demo Site)
 
-A modern, responsive website for David's Kitchen + Bar, a neighborhood restaurant in Cincinnati, Ohio.
+A demo restaurant website built by [Grey Chair Digital](https://greychair.digital). Not a real business — used as a portfolio mock for neighborhood restaurant concepts.
+
+**Live demo:** [red-booth-tavern-demo.vercel.app](https://red-booth-tavern-demo.vercel.app)  
+**Repository:** [github.com/grey-chair-dev/red-booth-tavern-demo](https://github.com/grey-chair-dev/red-booth-tavern-demo)
 
 ## Features
 
@@ -31,8 +34,8 @@ A modern, responsive website for David's Kitchen + Bar, a neighborhood restauran
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
-   cd "david's-kitchen---cincinnati"
+   git clone https://github.com/grey-chair-dev/red-booth-tavern-demo.git
+   cd red-booth-tavern-demo
    ```
 
 2. Install dependencies:
@@ -65,6 +68,7 @@ npm run preview
 
 ```
 ├── components/          # React components
+│   ├── Logo.tsx         # SVG + wordmark logo
 │   ├── Events.tsx
 │   ├── FeaturedFood.tsx
 │   ├── Features.tsx
@@ -74,7 +78,10 @@ npm run preview
 │   ├── MobileFloatingCall.tsx
 │   ├── Navbar.tsx
 │   └── Reviews.tsx
+├── public/              # Static assets
+│   └── red-booth.png    # Logo mark
 ├── App.tsx              # Main app component with routing
+├── site.ts              # Brand name, colors, and site config
 ├── Menu.tsx             # Menu page component
 ├── EventsPage.tsx       # Events page component
 ├── LocationPage.tsx     # Location page component
@@ -97,4 +104,4 @@ The app uses hash-based routing for navigation between pages. The main pages are
 
 ## License
 
-Private project - All rights reserved
+Private project — All rights reserved. Demo site only; not affiliated with any real business.

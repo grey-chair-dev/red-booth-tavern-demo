@@ -2,6 +2,8 @@
 import React, { useState } from 'react';
 import { Instagram, Facebook, Twitter, CheckCircle2 } from 'lucide-react';
 import { Page } from '../App';
+import { SITE } from '../site';
+import Logo from './Logo';
 
 interface FooterProps {
   onNavigate: (page: Page) => void;
@@ -22,14 +24,9 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           <div className="space-y-6">
             <button 
               onClick={() => onNavigate('home')}
-              className="p-2 rounded-sm inline-block"
+              className="rounded-sm inline-block"
             >
-              <img 
-                src="/logo.png" 
-                alt="David's Kitchen + Bar Logo" 
-                className="h-20 w-auto"
-                onError={(e) => { e.currentTarget.style.display = 'none'; }}
-              />
+              <Logo size="lg" />
             </button>
             <div className="text-navy/70 font-bold space-y-1">
               <p>123 Over-The-Rhine St</p>
@@ -82,10 +79,20 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         </div>
 
         <div className="border-t border-navy/10 pt-10 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-navy/40 text-xs font-bold uppercase tracking-widest text-center md:text-left">
-            &copy; {new Date().getFullYear()} David's Kitchen Cincinnati.
+          <p className="text-navy/40 text-xs font-bold text-center md:text-left">
+            &copy; {new Date().getFullYear()} {SITE.name}. Demo site — not a real business.
           </p>
-          <span className="text-navy/20 text-[10px] font-bold uppercase tracking-[.3em]">Powered by Toast</span>
+          <p className="text-navy/40 text-xs font-bold text-center md:text-right">
+            Built by{' '}
+            <a
+              href={SITE.greyChairUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-navy/60 hover:text-sand transition-colors underline underline-offset-2"
+            >
+              Grey Chair Digital
+            </a>
+          </p>
         </div>
       </div>
     </footer>

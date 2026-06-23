@@ -1,6 +1,7 @@
 
 import React, { useEffect, useState } from 'react';
-import { Phone, Mail, MapPin, MessageSquare, Send } from 'lucide-react';
+import { Phone, Mail, MessageSquare, Send } from 'lucide-react';
+import { SITE } from './site';
 
 const ContactPage: React.FC = () => {
   const [submitted, setSubmitted] = useState(false);
@@ -48,7 +49,7 @@ const ContactPage: React.FC = () => {
                   <Mail size={32} />
                 </div>
                 <h3 className="text-xl text-navy font-black uppercase mb-2">Email</h3>
-                <a href="mailto:hello@davidskitchenotr.com" className="text-navy font-bold hover:text-sand transition-colors">hello@davidskitchenotr.com</a>
+                <a href={`mailto:${SITE.email}`} className="text-navy font-bold hover:text-sand transition-colors">{SITE.email}</a>
               </div>
             </div>
 
