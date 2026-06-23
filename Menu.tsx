@@ -37,17 +37,16 @@ const MenuSection: React.FC<{ title: string; id: string; items: any[] }> = ({ ti
       <div className="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12">
         {items.map((item, idx) => (
           <div key={idx} className="flex flex-col group">
-            <div className="flex justify-between items-baseline mb-2">
-              <div className="flex items-center gap-3">
-                <span className="text-lg md:text-xl font-black text-navy uppercase leading-none tracking-tight">
+            <div className="flex justify-between items-baseline mb-2 gap-2 flex-wrap">
+              <div className="flex flex-wrap items-center gap-2 min-w-0 flex-1">
+                <span className="text-base sm:text-lg md:text-xl font-black text-navy uppercase leading-none tracking-tight">
                   {item.name}
                 </span>
-                <div className="flex gap-1">
+                <div className="flex gap-1 flex-wrap">
                   {item.allergens?.map((a: string) => <AllergenBadge key={a} label={a} />)}
                 </div>
               </div>
-              <div className="flex-grow mx-4 border-b-2 border-dotted border-gray-200 mb-1"></div>
-              <span className="text-lg md:text-xl font-black text-sand shrink-0">
+              <span className="text-base sm:text-lg md:text-xl font-black text-sand shrink-0 ml-auto">
                 {item.price}
               </span>
             </div>
@@ -95,9 +94,9 @@ const Menu: React.FC<MenuProps> = ({ onOrder }) => {
   ];
 
   return (
-    <div className="bg-cream min-h-screen pb-32">
-      <div className="bg-navy text-white py-16 px-4 sm:px-6 lg:px-8 text-center">
-        <h1 className="text-5xl md:text-8xl mb-4 tracking-tighter">Our Menu</h1>
+    <div className="bg-cream min-h-screen pb-8 md:pb-32">
+      <div className="bg-navy text-white py-12 sm:py-16 px-4 sm:px-6 lg:px-8 text-center">
+        <h1 className="text-3xl sm:text-5xl md:text-8xl mb-4 tracking-tighter">Our Menu</h1>
         <p className="text-sand text-lg md:text-xl font-bold uppercase tracking-[0.2em]">
           Fresh. Simple. Local.
         </p>
@@ -105,14 +104,14 @@ const Menu: React.FC<MenuProps> = ({ onOrder }) => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         {/* Category Grid - matching screenshot layout */}
-        <div className="sticky top-20 md:top-24 z-20 bg-cream/95 py-6 backdrop-blur-md mb-12">
-          <div className="max-w-3xl mx-auto grid grid-cols-2 md:grid-cols-3 gap-3">
+        <div className="sticky top-16 sm:top-20 md:top-24 z-20 bg-cream/95 py-4 sm:py-6 backdrop-blur-md mb-8 sm:mb-12 -mx-4 px-4 sm:mx-0 sm:px-0">
+          <div className="max-w-3xl mx-auto grid grid-cols-2 sm:grid-cols-3 gap-2 sm:gap-3">
             {menuCategories.map((cat, idx) => (
               <a
                 key={cat.id}
                 href={`#${cat.id}`}
                 onClick={(e) => handleCategoryJump(e, cat.id)}
-                className={`bg-navy text-white px-4 py-4 font-black text-center text-[10px] md:text-xs uppercase tracking-widest hover:bg-sand hover:text-navy transition-all border border-navy shadow-sm ${
+                className={`bg-navy text-white px-3 sm:px-4 py-3 sm:py-4 font-black text-center text-[10px] sm:text-xs uppercase tracking-widest hover:bg-sand hover:text-navy transition-all border border-navy shadow-sm min-h-[44px] flex items-center justify-center ${
                   idx >= 3 && menuCategories.length === 5 ? 'col-span-1' : ''
                 }`}
               >

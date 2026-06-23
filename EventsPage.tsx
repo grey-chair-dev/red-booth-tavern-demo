@@ -11,8 +11,8 @@ const EventsPage: React.FC = () => {
   return (
     <div className="bg-cream min-h-screen">
       {/* Header */}
-      <div className="bg-navy text-white py-16 px-4 sm:px-6 lg:px-8 text-center">
-        <h1 className="text-5xl md:text-8xl mb-4">Events</h1>
+      <div className="bg-navy text-white py-12 sm:py-16 px-4 sm:px-6 lg:px-8 text-center">
+        <h1 className="text-3xl sm:text-5xl md:text-8xl mb-4">Events</h1>
         <p className="text-sand text-lg md:text-xl font-bold uppercase tracking-widest">
           What's happening at the house.
         </p>
@@ -22,7 +22,7 @@ const EventsPage: React.FC = () => {
         {/* Weekly Recurring Section */}
         <section className="mb-20">
           <div className="border-l-8 border-sand pl-6 mb-12">
-            <h2 className="text-4xl md:text-6xl text-navy uppercase font-black tracking-tighter">Weekly Specials</h2>
+            <h2 className="text-2xl sm:text-4xl md:text-6xl text-navy uppercase font-black tracking-tighter">Weekly Specials</h2>
             <p className="text-gray-500 font-bold uppercase tracking-widest text-sm mt-2">Mark your calendar for these regulars.</p>
           </div>
 
@@ -68,13 +68,13 @@ const EventsPage: React.FC = () => {
         {/* Community Events */}
         <section className="mb-20">
           <div className="border-l-8 border-navy pl-6 mb-12">
-            <h2 className="text-4xl md:text-6xl text-navy uppercase font-black tracking-tighter">Upcoming Events</h2>
+            <h2 className="text-2xl sm:text-4xl md:text-6xl text-navy uppercase font-black tracking-tighter">Upcoming Events</h2>
             <p className="text-gray-500 font-bold uppercase tracking-widest text-sm mt-2">Specific dates and community gatherings.</p>
           </div>
 
           <div className="space-y-6">
             {EVENTS.map((event) => (
-              <div key={event.id} className="bg-navy text-white p-8 md:flex justify-between items-center group">
+              <div key={event.id} className="bg-navy text-white p-6 sm:p-8 flex flex-col md:flex-row md:justify-between md:items-center gap-4 group">
                 <div className="mb-6 md:mb-0">
                   <div className="flex items-center gap-2 text-sand mb-2">
                     <Calendar size={18} />
@@ -94,14 +94,14 @@ const EventsPage: React.FC = () => {
         </section>
 
         {/* Private Events CTA */}
-        <section className="bg-sand p-12 text-center md:text-left md:flex justify-between items-center">
-          <div className="max-w-2xl mb-8 md:mb-0">
-            <h2 className="text-3xl md:text-5xl text-navy mb-4">Host Your Own</h2>
+        <section className="bg-sand p-8 sm:p-12 text-center md:text-left flex flex-col md:flex-row md:justify-between md:items-center gap-6">
+          <div className="max-w-2xl">
+            <h2 className="text-2xl sm:text-3xl md:text-5xl text-navy mb-4">Host Your Own</h2>
             <p className="text-navy font-bold text-lg">Our dining room is available for holiday parties, birthdays, and local meetups. We don't charge a "room fee"—just a minimum food and drink spend.</p>
           </div>
           <a
             href="tel:5135550123"
-            className="inline-block bg-navy text-white px-10 py-5 font-black uppercase tracking-widest text-sm shadow-lg hover:bg-white hover:text-navy transition-all"
+            className="inline-block w-full sm:w-auto bg-navy text-white px-8 sm:px-10 py-4 sm:py-5 font-black uppercase tracking-widest text-sm shadow-lg hover:bg-white hover:text-navy transition-all min-h-[48px]"
           >
             Call To Book
           </a>

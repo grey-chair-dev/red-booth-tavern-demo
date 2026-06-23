@@ -64,25 +64,25 @@ const LocationHours: React.FC<LocationHoursProps> = ({ onSeeMore, onOrder }) => 
               </div>
             </div>
 
-            <div className="flex gap-4">
+            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
               <a
                 href="https://maps.google.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 bg-navy text-white px-8 py-4 font-black uppercase text-xs tracking-widest text-center"
+                className="flex-1 bg-navy text-white px-6 sm:px-8 py-4 font-black uppercase text-xs tracking-widest text-center min-h-[48px] flex items-center justify-center"
               >
                 Get Directions
               </a>
               <button
                 onClick={onOrder}
-                className="flex-1 bg-sand text-navy px-8 py-4 font-black uppercase text-xs tracking-widest text-center"
+                className="flex-1 bg-sand text-navy px-6 sm:px-8 py-4 font-black uppercase text-xs tracking-widest text-center min-h-[48px]"
               >
                 Order Online
               </button>
             </div>
           </div>
 
-          <div className="h-96 lg:h-auto bg-gray-100 border border-gray-200 overflow-hidden relative">
+          <div className="h-64 sm:h-80 lg:h-auto min-h-[16rem] bg-gray-100 border border-gray-200 overflow-hidden relative">
              <img 
               src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&q=80&w=1200" 
               alt="Neighborhood Map" 

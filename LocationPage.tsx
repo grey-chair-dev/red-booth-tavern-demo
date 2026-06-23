@@ -14,8 +14,8 @@ const LocationPage: React.FC<LocationPageProps> = ({ onOrder }) => {
   return (
     <div className="bg-cream min-h-screen">
       {/* Header */}
-      <div className="bg-navy text-white py-16 px-4 sm:px-6 lg:px-8 text-center">
-        <h1 className="text-5xl md:text-8xl mb-4">Location & Hours</h1>
+      <div className="bg-navy text-white py-12 sm:py-16 px-4 sm:px-6 lg:px-8 text-center">
+        <h1 className="text-3xl sm:text-5xl md:text-8xl mb-4">Location & Hours</h1>
         <p className="text-sand text-lg md:text-xl font-bold uppercase tracking-widest">
           The house with the parking lot in OTR.
         </p>
@@ -42,7 +42,7 @@ const LocationPage: React.FC<LocationPageProps> = ({ onOrder }) => {
                     href="https://maps.google.com?q=123+Over-The-Rhine+St+Cincinnati+OH" 
                     target="_blank" 
                     rel="noopener noreferrer"
-                    className="text-navy font-black text-2xl hover:text-sand block leading-tight"
+                    className="text-navy font-black text-xl sm:text-2xl hover:text-sand block leading-tight"
                   >
                     123 Over-The-Rhine St.<br />
                     Cincinnati, OH 45202
@@ -58,7 +58,7 @@ const LocationPage: React.FC<LocationPageProps> = ({ onOrder }) => {
                   <h4 className="font-black uppercase text-xs text-gray-400 mb-1">Call Us</h4>
                   <a 
                     href="tel:5135550123" 
-                    className="text-navy font-black text-2xl hover:text-sand block"
+                    className="text-navy font-black text-xl sm:text-2xl hover:text-sand block"
                   >
                     (513) 555-0123
                   </a>
@@ -72,7 +72,7 @@ const LocationPage: React.FC<LocationPageProps> = ({ onOrder }) => {
                 </div>
                 <div>
                   <h4 className="font-black uppercase text-xs text-gray-400 mb-1">Parking Info</h4>
-                  <p className="text-navy font-black text-2xl">Private Lot + Street Parking</p>
+                  <p className="text-navy font-black text-xl sm:text-2xl">Private Lot + Street Parking</p>
                   <p className="text-gray-500 font-bold text-sm mt-1">Our dedicated lot is free for customers. If it's full, there is metered parking on OTR St.</p>
                 </div>
               </div>
@@ -104,31 +104,31 @@ const LocationPage: React.FC<LocationPageProps> = ({ onOrder }) => {
             </div>
             
             <div className="space-y-6">
-              <div className="flex justify-between items-center border-b border-gray-100 pb-4">
+              <div className="flex flex-col gap-1 sm:flex-row sm:justify-between sm:items-center border-b border-gray-100 pb-4">
                 <span className="font-black text-navy uppercase tracking-widest text-sm">Monday</span>
                 <span className="font-bold text-gray-600">10:00 AM – 10:00 PM</span>
               </div>
-              <div className="flex justify-between items-center border-b border-gray-100 pb-4">
+              <div className="flex flex-col gap-1 sm:flex-row sm:justify-between sm:items-center border-b border-gray-100 pb-4">
                 <span className="font-black text-navy uppercase tracking-widest text-sm">Tuesday</span>
                 <span className="font-bold text-gray-600">10:00 AM – 10:00 PM</span>
               </div>
-              <div className="flex justify-between items-center border-b border-gray-100 pb-4">
+              <div className="flex flex-col gap-1 sm:flex-row sm:justify-between sm:items-center border-b border-gray-100 pb-4">
                 <span className="font-black text-navy uppercase tracking-widest text-sm">Wednesday</span>
                 <span className="font-bold text-gray-600">10:00 AM – 10:00 PM</span>
               </div>
-              <div className="flex justify-between items-center border-b border-gray-100 pb-4">
+              <div className="flex flex-col gap-1 sm:flex-row sm:justify-between sm:items-center border-b border-gray-100 pb-4">
                 <span className="font-black text-navy uppercase tracking-widest text-sm">Thursday</span>
                 <span className="font-bold text-gray-600">10:00 AM – 10:00 PM</span>
               </div>
-              <div className="flex justify-between items-center border-b-2 border-sand pb-4">
+              <div className="flex flex-col gap-1 sm:flex-row sm:justify-between sm:items-center border-b-2 border-sand pb-4">
                 <span className="font-black text-navy uppercase tracking-widest text-sm">Friday</span>
                 <span className="font-black text-navy">10:00 AM – 11:00 PM</span>
               </div>
-              <div className="flex justify-between items-center border-b-2 border-sand pb-4">
+              <div className="flex flex-col gap-1 sm:flex-row sm:justify-between sm:items-center border-b-2 border-sand pb-4">
                 <span className="font-black text-navy uppercase tracking-widest text-sm">Saturday</span>
                 <span className="font-black text-navy">10:00 AM – 11:00 PM</span>
               </div>
-              <div className="flex justify-between items-center pb-2">
+              <div className="flex flex-col gap-1 sm:flex-row sm:justify-between sm:items-center pb-2">
                 <span className="font-black text-navy uppercase tracking-widest text-sm">Sunday</span>
                 <span className="font-bold text-gray-600">10:00 AM – 10:00 PM</span>
               </div>
@@ -145,16 +145,16 @@ const LocationPage: React.FC<LocationPageProps> = ({ onOrder }) => {
         </div>
 
         {/* Map Placeholder/Image Section */}
-        <div className="mt-16 border-2 border-navy overflow-hidden h-[400px] relative group">
+        <div className="mt-12 sm:mt-16 border-2 border-navy overflow-hidden h-56 sm:h-[400px] relative group">
           <img 
             src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&q=80&w=1200" 
             alt="Neighborhood Map Area" 
             className="w-full h-full object-cover grayscale brightness-75 group-hover:grayscale-0 transition-all duration-700"
           />
           <div className="absolute inset-0 flex items-center justify-center">
-            <div className="bg-navy text-white p-8 shadow-2xl border-2 border-sand text-center">
-              <p className="font-black uppercase tracking-widest text-xs mb-2 text-sand">Visit The House</p>
-              <p className="font-black text-2xl uppercase">123 Over-The-Rhine St.</p>
+            <div className="bg-navy text-white p-4 sm:p-8 shadow-2xl border-2 border-sand text-center mx-4">
+              <p className="font-black uppercase tracking-widest text-[10px] sm:text-xs mb-2 text-sand">Visit The House</p>
+              <p className="font-black text-lg sm:text-2xl uppercase">123 Over-The-Rhine St.</p>
             </div>
           </div>
         </div>

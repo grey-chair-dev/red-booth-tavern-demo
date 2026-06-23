@@ -18,9 +18,9 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
   };
 
   return (
-    <footer id="contact" className="bg-white text-navy pt-20 pb-10">
+    <footer id="contact" className="bg-white text-navy pt-12 sm:pt-20 pb-8 sm:pb-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 sm:gap-12 mb-12 sm:mb-16">
           <div className="space-y-6">
             <button 
               onClick={() => onNavigate('home')}
@@ -49,16 +49,16 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 <CheckCircle2 size={18} /> You're on the list.
               </div>
             ) : (
-              <form className="flex" onSubmit={handleSubscribe}>
+              <form className="flex flex-col sm:flex-row gap-2 sm:gap-0" onSubmit={handleSubscribe}>
                 <input
                   type="email"
                   placeholder="Email Address"
-                  className="bg-navy/5 border border-navy/20 px-4 py-3 text-navy focus:outline-none focus:border-sand flex-grow placeholder:text-navy/30"
+                  className="bg-navy/5 border border-navy/20 px-4 py-3 text-navy focus:outline-none focus:border-sand flex-grow placeholder:text-navy/30 min-h-[48px] w-full"
                   required
                 />
                 <button
                   type="submit"
-                  className="bg-sand text-navy px-8 py-3 font-black uppercase text-xs tracking-widest hover:bg-navy hover:text-white transition-all"
+                  className="bg-sand text-navy px-8 py-3 font-black uppercase text-xs tracking-widest hover:bg-navy hover:text-white transition-all min-h-[48px] sm:shrink-0"
                 >
                   Join
                 </button>
@@ -68,7 +68,7 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
 
           <div className="space-y-6">
             <h4 className="font-black uppercase text-xs tracking-widest text-sand">Quick Links</h4>
-            <ul className="space-y-4 font-bold text-xs uppercase tracking-widest">
+            <ul className="grid grid-cols-2 sm:grid-cols-1 gap-x-4 gap-y-3 font-bold text-xs uppercase tracking-widest">
               <li><button onClick={() => onNavigate('menu')} className="text-navy hover:text-sand text-left uppercase">Menu</button></li>
               <li><button onClick={() => onNavigate('order')} className="text-navy hover:text-sand text-left uppercase">Order Online</button></li>
               <li><button onClick={() => onNavigate('events')} className="text-navy hover:text-sand text-left uppercase">Events</button></li>

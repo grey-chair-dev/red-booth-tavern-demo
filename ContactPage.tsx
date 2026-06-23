@@ -16,10 +16,10 @@ const ContactPage: React.FC = () => {
   };
 
   return (
-    <div className="bg-cream min-h-screen">
+    <div className="bg-cream min-h-screen pb-4 md:pb-0">
       {/* Header */}
-      <div className="bg-navy text-white py-16 px-4 sm:px-6 lg:px-8 text-center">
-        <h1 className="text-5xl md:text-8xl mb-4">Contact Us</h1>
+      <div className="bg-navy text-white py-12 sm:py-16 px-4 sm:px-6 lg:px-8 text-center">
+        <h1 className="text-3xl sm:text-5xl md:text-8xl mb-4">Contact Us</h1>
         <p className="text-sand text-lg md:text-xl font-bold uppercase tracking-widest">
           Get in touch with the team.
         </p>

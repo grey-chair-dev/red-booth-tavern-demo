@@ -26,7 +26,7 @@ const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
   }, []);
 
   return (
-    <section className="relative w-full h-[55vh] md:h-[75vh] overflow-hidden bg-navy">
+    <section className="relative w-full min-h-[420px] h-[62vh] sm:h-[55vh] md:h-[75vh] overflow-hidden bg-navy">
       <div className="absolute inset-0">
         <img
           src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&q=80&w=1600"
@@ -37,32 +37,32 @@ const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
         <div className="absolute inset-0 bg-black/30"></div>
       </div>
 
-      <div className="relative h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center items-start">
-        <h1 className="text-white text-5xl md:text-8xl mb-2 max-w-2xl">
+      <div className="relative h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center items-start py-10 sm:py-0">
+        <h1 className="text-white text-3xl sm:text-5xl md:text-8xl mb-2 max-w-2xl leading-[0.95]">
           Brunch. Burgers. Dinner.
         </h1>
-        <p className="text-white text-lg md:text-xl max-w-lg mb-8 font-bold">
+        <p className="text-white text-base sm:text-lg md:text-xl max-w-lg mb-6 sm:mb-8 font-bold">
           {SITE.tagline}
         </p>
         
-        <div className="flex flex-col sm:row gap-4 mb-8 w-full sm:w-auto">
-          <div className="flex gap-4">
+        <div className="flex flex-col gap-3 sm:gap-4 mb-6 sm:mb-8 w-full max-w-md sm:max-w-none sm:w-auto">
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full">
             <button
               onClick={() => onNavigate('menu')}
-              className="flex-1 sm:flex-none px-8 py-4 bg-white text-navy font-black text-center text-sm uppercase tracking-widest"
+              className="w-full sm:w-auto sm:flex-none px-6 sm:px-8 py-4 bg-white text-navy font-black text-center text-sm uppercase tracking-widest min-h-[48px]"
             >
               View Menu
             </button>
             <button
               onClick={() => onNavigate('order')}
-              className="flex-1 sm:flex-none px-8 py-4 bg-sand text-navy font-black text-center text-sm uppercase tracking-widest"
+              className="w-full sm:w-auto sm:flex-none px-6 sm:px-8 py-4 bg-sand text-navy font-black text-center text-sm uppercase tracking-widest min-h-[48px]"
             >
               Order Online
             </button>
           </div>
         </div>
 
-        <div className="text-navy bg-sand px-4 py-2 font-black text-sm uppercase tracking-widest">
+        <div className="text-navy bg-sand px-4 py-2 font-black text-xs sm:text-sm uppercase tracking-widest">
           {status}
         </div>
       </div>

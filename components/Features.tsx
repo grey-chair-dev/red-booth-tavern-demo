@@ -19,7 +19,7 @@ const Features: React.FC = () => {
             <p className="text-gray-600 font-bold">Craft cocktails and local draft beers.</p>
           </div>
         </div>
-        <p className="text-navy text-xl font-black text-left">
+        <p className="text-navy text-lg sm:text-xl font-black text-left leading-snug">
           Come solo or with friends — seat yourself at the bar or grab a table.
         </p>
       </div>

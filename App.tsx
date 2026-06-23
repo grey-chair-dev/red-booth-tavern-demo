@@ -58,7 +58,7 @@ const App: React.FC = () => {
     <div className="min-h-screen flex flex-col font-sans">
       <Navbar onNavigate={navigateTo} currentPage={currentPage} />
       
-      <main className="flex-grow">
+      <main className="flex-grow mobile-page-pad">
         {currentPage === 'home' && (
           <>
             <Hero onNavigate={navigateTo} />
@@ -78,7 +78,7 @@ const App: React.FC = () => {
 
       <Footer onNavigate={navigateTo} />
       
-      <MobileFloatingCall onNavigate={navigateTo} />
+      <MobileFloatingCall onNavigate={navigateTo} hidden={currentPage === 'order'} />
     </div>
   );
 };

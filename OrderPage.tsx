@@ -129,20 +129,21 @@ const OrderPage: React.FC = () => {
   }
 
   return (
-    <div className="bg-cream min-h-screen pb-24">
+    <div className="bg-cream min-h-screen pb-[max(6rem,env(safe-area-inset-bottom))] md:pb-8">
       {/* Header */}
-      <div className="bg-navy text-white py-12 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto flex justify-between items-end">
-          <div className="flex items-center gap-6">
+      <div className="bg-navy text-white py-10 sm:py-12 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto flex justify-between items-center gap-4">
+          <div className="flex items-center gap-3 sm:gap-6 min-w-0">
              <button 
               onClick={() => window.location.hash = ''} 
-              className="hidden lg:flex items-center gap-2 text-sand font-black uppercase text-xs tracking-widest hover:text-white"
+              className="flex items-center justify-center gap-2 text-sand font-black uppercase text-xs tracking-widest hover:text-white min-h-[44px] min-w-[44px] shrink-0"
+              aria-label="Back to home"
             >
-              <ArrowLeft size={16} /> Back
+              <ArrowLeft size={18} /> <span className="hidden sm:inline">Back</span>
             </button>
-            <div>
-              <h1 className="text-4xl md:text-6xl mb-2">Order Online</h1>
-              <p className="text-sand text-xs md:text-sm font-black uppercase tracking-widest">
+            <div className="min-w-0">
+              <h1 className="text-2xl sm:text-4xl md:text-6xl mb-1 sm:mb-2 leading-tight">Order Online</h1>
+              <p className="text-sand text-[10px] sm:text-xs md:text-sm font-black uppercase tracking-widest truncate">
                 Pickup from 123 Over-The-Rhine St.
               </p>
             </div>
@@ -180,7 +181,7 @@ const OrderPage: React.FC = () => {
 
         {/* Menu Items */}
         <div className="flex-grow">
-          <div className="lg:hidden flex overflow-x-auto gap-2 pb-4 mb-6 no-scrollbar sticky top-20 bg-cream/95 z-20 pt-2 backdrop-blur-sm">
+          <div className="lg:hidden flex overflow-x-auto gap-2 pb-4 mb-6 no-scrollbar sticky top-16 sm:top-20 bg-cream/95 z-20 pt-2 backdrop-blur-sm -mx-4 px-4 sm:mx-0 sm:px-0">
             {categories.map(cat => (
               <button
                 key={cat.id}
