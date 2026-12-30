@@ -1,107 +1,31 @@
-# The Red Booth Tavern (Demo Site)
+# The Red Booth (demo)
 
-A demo restaurant website built by [Grey Chair Digital](https://greychair.digital). Not a real business — used as a portfolio mock for neighborhood restaurant concepts.
+Demo restaurant website by Grey Chair Digital: menu, events, location, contact and an order page.
 
-**Live demo:** [red-booth-tavern-demo.vercel.app](https://red-booth-tavern-demo.vercel.app)  
-**Repository:** [github.com/grey-chair-dev/red-booth-tavern-demo](https://github.com/grey-chair-dev/red-booth-tavern-demo)
+<p align="center"><img src="docs/screenshot.png" width="760" alt="Home page of The Red Booth (demo)"></p>
 
-## Features
+## Run it
 
-- **Home Page**: Hero section, features, featured food items, customer reviews, events preview, and location/hours
-- **Menu Page**: Full menu with categories (Brunch, Apps, Burgers, Mains, Drinks)
-- **Events Page**: Weekly events including trivia, jazz nights, and game day brunch
-- **Location Page**: Restaurant location and hours information
-- **Contact Page**: Contact information and form
-- **Order Page**: Online ordering interface
-- **Mobile-Friendly**: Responsive design with floating call button on mobile devices
-
-## Tech Stack
-
-- **React 19** - UI library
-- **TypeScript** - Type safety
-- **Vite** - Build tool and dev server
-- **Tailwind CSS** - Styling
-- **Lucide React** - Icons
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js (v18 or higher recommended)
-- npm or yarn
-
-### Installation
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/grey-chair-dev/red-booth-tavern-demo.git
-   cd red-booth-tavern-demo
-   ```
-
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
-
-4. Open your browser and navigate to `http://localhost:3000`
-
-### Build for Production
+You need Node.js 18 or newer.
 
 ```bash
-npm run build
+git clone https://github.com/grey-chair-dev/red-booth-tavern-demo.git
+cd red-booth-tavern-demo
+npm install
+npm run dev
 ```
 
-The production build will be in the `dist` directory.
+Open <http://localhost:3000>.
 
-### Preview Production Build
+`npm run build` writes the static site to `dist/`, and `npm run preview` serves that build.
 
-```bash
-npm run preview
-```
+## What is in it
 
-## Project Structure
+Pages: home, menu, events, location, contact, order. Name, colors and contact details are in `site.ts`; menu and event data in `constants.tsx`.
 
-```
-├── components/          # React components
-│   ├── Logo.tsx         # SVG + wordmark logo
-│   ├── Events.tsx
-│   ├── FeaturedFood.tsx
-│   ├── Features.tsx
-│   ├── Footer.tsx
-│   ├── Hero.tsx
-│   ├── LocationHours.tsx
-│   ├── MobileFloatingCall.tsx
-│   ├── Navbar.tsx
-│   └── Reviews.tsx
-├── public/              # Static assets
-│   └── red-booth.png    # Logo mark
-├── App.tsx              # Main app component with routing
-├── site.ts              # Brand name, colors, and site config
-├── Menu.tsx             # Menu page component
-├── EventsPage.tsx       # Events page component
-├── LocationPage.tsx     # Location page component
-├── ContactPage.tsx      # Contact page component
-├── OrderPage.tsx        # Order page component
-├── constants.tsx        # Data constants (reviews, events, menu items)
-├── types.ts             # TypeScript type definitions
-└── vite.config.ts       # Vite configuration
-```
+Built with React, TypeScript and Vite.
 
-## Development
+## Before you publish
 
-The app uses hash-based routing for navigation between pages. The main pages are:
-- Home (`/`)
-- Menu (`/#menu`)
-- Events (`/#events-page`)
-- Location (`/#location-page`)
-- Contact (`/#contact-page`)
-- Order (`/#order`)
-
-## License
-
-Private project — All rights reserved. Demo site only; not affiliated with any real business.
+- **Forms do not send anything.** Submitting only updates the page. Connect them to a form service or a server first.
+- Page addresses use `#/…` (hash routing).
